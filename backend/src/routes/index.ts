@@ -17,7 +17,6 @@ router.get('/test', (req, res) => {
   res.json({
     success: true,
     message: 'Backend API is working perfectly!',
-    vps_ip: '31.97.77.215',
     timestamp: new Date().toISOString()
   });
 });
